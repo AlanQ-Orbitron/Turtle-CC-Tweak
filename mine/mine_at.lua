@@ -1,5 +1,9 @@
 local args = { ... }
 
-for i, arg in ipairs(args) do
-    print(i, arg)
-end
+local delta_pos = {
+    x = args[0],
+    y = args[1],
+    z = args[2],
+}
+
+print(delta_pos)
