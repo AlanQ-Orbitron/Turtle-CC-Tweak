@@ -6,4 +6,7 @@ local delta_pos = {
     z = args[2],
 }
 
-print(delta_pos)
+for i = 1, math.abs(delta_pos.x) do
+    turtle.dig()
+    turtle.forward()
+end
