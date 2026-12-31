@@ -1,0 +1,21 @@
+{
+  "runtime.version": "Lua 5.2",
+  "workspace.library": [
+    "/home/alan/.local/share/nvim/lua-ls-libraries/cc-tweaked/library"
+  ],
+  "diagnostics.globals": [
+    "turtle",
+    "peripheral",
+    "redstone",
+    "rednet",
+    "http",
+    "fs",
+    "term",
+    "colors",
+    "colours",
+    "shell",
+    "commands",
+    "textutils",
+    "gps"
+  ]
+}
